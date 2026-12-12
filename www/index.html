@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTTP plugin test</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>HTTP plugin test</h1>
+    <form id="http-form">
+      <label for="input1">input1</label>
+      <input id="input1" name="input1" type="text" value="primer valor" required>
+      <label for="input2">input2</label>
+      <input id="input2" name="input2" type="text" value="segundo valor" required>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <pre id="response" aria-live="polite"></pre>
+  </main>
+</body>
+</html>

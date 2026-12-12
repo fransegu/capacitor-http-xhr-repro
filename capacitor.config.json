@@ -1,0 +1,10 @@
+{
+  "appId": "com.fran.miapp",
+  "appName": "Mi app Capacitor",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
